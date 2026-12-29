@@ -17,4 +17,5 @@ dist/
 *.token
 temp/
 cache/
+tool/
 '@ | Set-Content -Encoding ascii .gitignore

@@ -1,6 +1,8 @@
 
 import sys
 import random
+from pathlib import Path
+from PySide6.QtGui import QIcon
 
 from datetime import date, datetime, timedelta
 
@@ -1274,6 +1276,18 @@ if __name__ == "__main__":
 
     app.setStyle("Fusion")
     app.setStyleSheet(STYLE)
+
+    base_path = Path(
+        getattr(
+            sys,
+            "_MEIPASS",
+            Path(__file__).resolve().parent
+        )
+    )
+
+    app.setWindowIcon(
+        QIcon(str(base_path / "assets" / "icon.ico"))
+    )
 
     window = MainWindow()
 
