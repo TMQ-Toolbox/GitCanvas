@@ -1,0 +1,20 @@
+@'
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+*.exe
+*.spec
+.vscode/
+.idea/
+.env
+.env.*
+*.log
+*.token
+temp/
+cache/
+'@ | Set-Content -Encoding ascii .gitignore
